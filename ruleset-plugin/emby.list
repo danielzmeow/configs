@@ -1,5 +1,8 @@
-host-suffix, emby.misakaf.org, PROXY
-host-suffix, porn.aca.best, PROXY
-host-suffix, emby.aca.best, PROXY
-host-suffix, push-kr.misakaf.org, PROXY
-IP-CIDR, 102.223.180.108/32, PROXY
+DOMAIN,iris.pvq.cc
+DOMAIN-SUFFIX,iris520.vip
+DOMAIN-SUFFIX,irisyyds.top
+DOMAIN,iris.niceduck.lol
+DOMAIN-SUFFIX,emby.misakaf.org
+DOMAIN-SUFFIX,porn.aca.best
+DOMAIN-SUFFIX,emby.aca.best
+DOMAIN-SUFFIX,push-kr.misakaf.org
